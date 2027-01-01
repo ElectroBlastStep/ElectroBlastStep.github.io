@@ -24,8 +24,9 @@ description: >- # this means to ignore newlines until "baseurl:"
   Official website of ElectroBlastStep (ElStep) - game developer, pixel artist, and gamer.
 baseurl: "" # the subpath of your site, e.g. /blog
 url: "" # the base hostname & protocol for your site, e.g. http://example.com
-twitter_username: realElStep
-github_username:  ElectroBlastStep
+author:
+  name: ElStep Games
+  email: electroblaststep@proton.me
 
 # Build settings
 # theme: minima
@@ -40,6 +41,13 @@ minima:
     - about.markdown
     - games.markdown
     - contacts.markdown
+  social_links:
+    - title: GitHub
+      icon: github
+      url: "https://github.com/ElectroBlastStep"
+    - title: Twitter / X
+      icon: x-twitter # или twitter
+      url: "https://x.com/realElStep"
 
 # Exclude from processing.
 # The following items will not be processed, by default.
