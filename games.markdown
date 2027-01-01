@@ -20,8 +20,11 @@ permalink: /games/
 
 <div markdown="1">
 
-## [Melocraft](https://itch.io)
-![Melocraft cover](https://itch.zone)
+<!-- Gemini ахуел все url убрал пришлось фиксить -->
+
+
+## [Melocraft](https://electroblaststep.itch.io/melocraft)
+![Melocraft cover](https://img.itch.zone/aW1nLzI4MDIxMTYyLnBuZw==/315x250%23c/x77jMt.png)
 Small island survival game, inspired by Minicraft and Forager.  
 *Made with TIC-80*
 
@@ -29,8 +32,8 @@ Small island survival game, inspired by Minicraft and Forager.
 
 <div markdown="1">
 
-## [WinMines95](https://itch.io)
-![WinMines95 cover](https://itch.zone)
+## [WinMines95](https://electroblaststep.itch.io/winmines95)
+![WinMines95 cover](https://img.itch.zone/aW1nLzMxMDg2ODQzLnBuZw==/315x250%23c/IxTwRm.png)
 Retro adaptation of popular gambling game for Ludum Dare 60.  
 *Made with TIC-80*
 
@@ -38,8 +41,8 @@ Retro adaptation of popular gambling game for Ludum Dare 60.
 
 <div markdown="1">
 
-## [Defold Brick breaker](https://itch.io)
-![Defold Brick breaker cover](https://itch.zone)
+## [Defold Brick breaker](https://electroblaststep.itch.io/defold-brick-breaker)
+![Defold Brick breaker cover](https://img.itch.zone/aW1nLzMwMjI2Mjg5LnBuZw==/315x250%23c/QokZnx.png)
 Simple Brick breaker game made with Defold engine.  
 *Made with Defold*
 
@@ -47,8 +50,8 @@ Simple Brick breaker game made with Defold engine.
 
 <div markdown="1">
 
-## [Stack Survival](https://itch.io)
-![Stack Survival cover](https://itch.zone)
+## [Stack Survival](https://electroblaststep.itch.io/stack-survival)
+![Stack Survival cover](https://img.itch.zone/aW1nLzIxNDgxMzI4LnBuZw==/315x250%23c/xGkulG.png)
 A game where inventory works like a LIFO-stack.  
 *Made with Godot (abandoned)*
 
