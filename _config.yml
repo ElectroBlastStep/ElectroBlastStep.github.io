@@ -28,9 +28,11 @@ twitter_username: realElStep
 github_username:  ElectroBlastStep
 
 # Build settings
-theme: minima
+# theme: minima
+remote_theme: jekyll/minima
 plugins:
   - jekyll-feed
+  - jekyll-remote-theme
 
 minima:
   skin: solarized-dark
