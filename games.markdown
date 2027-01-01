@@ -4,23 +4,43 @@ title: Games
 permalink: /games/
 ---
 
-## [Melocraft](https://electroblaststep.itch.io/melocraft)
-![Melocraft cover](https://img.itch.zone/aW1nLzI4MDIxMTYyLnBuZw==/315x250%23c/x77jMt.png)
-<figcaption>Small island survival game, inspired by Minicraft and Forager.</figcaption>
-<figcaption>Made with TIC-80</figcaption>
+<style>
+  .grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 24px;
+  }
+  .grid img { image-rendering: pixelated; }
+</style>
 
+<div class="grid">
 
-## [WinMines95](https://electroblaststep.itch.io/winmines95)
-![WinMines95 cover](https://img.itch.zone/aW1nLzMxMDg2ODQzLnBuZw==/315x250%23c/IxTwRm.png)
-<figcaption>Retro adaptation of popular gambling game for Ludum Dare 60.</figcaption>
-<figcaption>Made with TIC-80</figcaption>
+<div markdown="1">
+## [Melocraft](https://itch.io)
+![Melocraft cover](https://itch.zone)
+Small island survival game, inspired by Minicraft and Forager.  
+*Made with TIC-80*
+</div>
 
-## [Defold Brick breaker](https://electroblaststep.itch.io/defold-brick-breaker)
-![Defold Brick breaker cover](https://img.itch.zone/aW1nLzMwMjI2Mjg5LnBuZw==/315x250%23c/QokZnx.png)
-<figcaption>Simple Brick breaker game made with Defold engine.</figcaption>
-<figcaption>Made with Defold</figcaption>
+<div markdown="1">
+## [WinMines95](https://itch.io)
+![WinMines95 cover](https://itch.zone)
+Retro adaptation of popular gambling game for Ludum Dare 60.  
+*Made with TIC-80*
+</div>
 
-## [Stack Survival](https://electroblaststep.itch.io/stack-survival)
-![Stack Survival cover](https://img.itch.zone/aW1nLzIxNDgxMzI4LnBuZw==/315x250%23c/xGkulG.png)
-<figcaption>A game where inventory works like a LIFO-stack.</figcaption>
-<figcaption>Made with Godot (abandoned)</figcaption>
+<div markdown="1">
+## [Defold Brick breaker](https://itch.io)
+![Defold Brick breaker cover](https://itch.zone)
+Simple Brick breaker game made with Defold engine.  
+*Made with Defold*
+</div>
+
+<div markdown="1">
+## [Stack Survival](https://itch.io)
+![Stack Survival cover](https://itch.zone)
+A game where inventory works like a LIFO-stack.  
+*Made with Godot (abandoned)*
+</div>
+
+</div>
